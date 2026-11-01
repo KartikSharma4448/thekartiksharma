@@ -57,6 +57,28 @@ export const portfolioData: PortfolioData = {
     },
     projects: [
         {
+            id: "school-erp",
+            slug: "school-erp",
+            title: "School ERP",
+            description: "A unified school management platform for administrators, teachers, students and parents. Coming soon.",
+            longDescription: "Coming soon. School ERP is being planned as a focused management platform for academic operations, attendance, fees, timetable, notices and communication across administrators, teachers, students and parents.",
+            techStack: ["Next.js", "TypeScript", "PostgreSQL", "Flutter"],
+            tools: ["Figma", "VS Code", "Git"],
+            status: "planned",
+            startDate: "2026-11-01",
+            customTimeline: "Coming Soon",
+            category: "Education Technology & ERP",
+            role: "Full Stack Developer",
+            team: "Upcoming Project",
+            highlights: ["School Operations", "Parent & Teacher Portals", "Coming Soon"],
+            features: [
+                {
+                    title: "Coming Soon",
+                    items: ["The School ERP project is currently being planned.", "Feature details and a live preview will be added after the project is ready."]
+                }
+            ]
+        },
+        {
             id: "my-purse",
             slug: "my-purse-offline-android-wallet",
             title: "My Purse - Offline Android Card & Document Vault",
@@ -107,28 +129,6 @@ export const portfolioData: PortfolioData = {
                 { title: "Build on macOS / Linux (JDK 17+ and Android SDK 36)", type: "code", cmd: "chmod +x gradlew\n./gradlew assembleDebug testDebugUnitTest lintDebug" },
                 { title: "Build on Windows PowerShell", type: "code", cmd: ".\\gradlew.bat assembleDebug testDebugUnitTest lintDebug" },
                 { title: "Project Status", type: "text", code: "Completed project; not yet published on Google Play. Root / malware detection and portable backup / restore are not included. Settings / app-lock components currently have no dashboard entry point. Uninstalling or clearing app data deletes the vault; keep original copies of important documents." }
-            ]
-        },
-        {
-            id: "school-erp",
-            slug: "school-erp",
-            title: "School ERP",
-            description: "A unified school management platform for administrators, teachers, students and parents. Coming soon.",
-            longDescription: "Coming soon. School ERP is being planned as a focused management platform for academic operations, attendance, fees, timetable, notices and communication across administrators, teachers, students and parents.",
-            techStack: ["Next.js", "TypeScript", "PostgreSQL", "Flutter"],
-            tools: ["Figma", "VS Code", "Git"],
-            status: "planned",
-            startDate: "2026-11-01",
-            customTimeline: "Coming Soon",
-            category: "Education Technology & ERP",
-            role: "Full Stack Developer",
-            team: "Upcoming Project",
-            highlights: ["School Operations", "Parent & Teacher Portals", "Coming Soon"],
-            features: [
-                {
-                    title: "Coming Soon",
-                    items: ["The School ERP project is currently being planned.", "Feature details and a live preview will be added after the project is ready."]
-                }
             ]
         },
         {
