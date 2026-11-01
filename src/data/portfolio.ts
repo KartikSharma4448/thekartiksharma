@@ -66,14 +66,14 @@ export const portfolioData: PortfolioData = {
             seoKeywords: ["My Purse Android app", "offline Android wallet", "encrypted document vault", "open-source Kotlin app", "bank card and ID organizer"],
             applicationCategory: "UtilitiesApplication",
             operatingSystem: "Android 8.0 and newer",
-            longDescription: "My Purse is a native Android card and document organizer that keeps its vault on the user's device. The Kotlin and Jetpack Compose interface opens with a bundled startup video, then presents Cards and Documents in a minimal two-tab dashboard with floating controls, a lavender ribbon and a vertical swipe carousel. Users can store bank-card reference details, import front/back ID images, flip cards, copy selected fields and import PDFs or images. Room with SQLCipher encrypts the database, Tink encrypts imported files, and Android Keystore protects key material. The app has no account, server, advertising, analytics, cloud sync or Internet permission. The MIT-licensed source is public on GitHub and remains under active development.",
+            longDescription: "My Purse is a completed native Android card and document organizer that keeps its vault on the user's device. The Kotlin and Jetpack Compose interface opens with a bundled startup video, then presents Cards and Documents in a minimal two-tab dashboard with floating controls, a lavender ribbon and a vertical swipe carousel. Users can store bank-card reference details, import front/back ID images, flip cards, copy selected fields and import PDFs or images. Room with SQLCipher encrypts the database, Tink encrypts imported files, and Android Keystore protects key material. The app has no account, server, advertising, analytics, cloud sync or Internet permission. The MIT-licensed source is public on GitHub. It is not yet published on Google Play.",
             image: "/Projects/My-Purse/cover.png",
             techStack: ["Kotlin", "Jetpack Compose", "Room", "SQLCipher", "Tink", "Android Keystore", "Media3", "Kotlin Coroutines"],
             tools: ["Android Studio", "Gradle", "GitHub Actions", "Figma", "Git"],
-            status: "ongoing",
+            status: "completed",
             repoUrl: "https://github.com/KartikSharma4448/My-Purse",
             startDate: "2026-10-06",
-            customTimeline: "October 2026 - ongoing",
+            customTimeline: "October 2026",
             category: "Native Android & Offline Storage",
             role: "Android Developer",
             team: "Personal Open-Source Project",
@@ -106,7 +106,29 @@ export const portfolioData: PortfolioData = {
                 { title: "Clone the Open-Source Repository", type: "code", cmd: "git clone https://github.com/KartikSharma4448/My-Purse.git\ncd My-Purse" },
                 { title: "Build on macOS / Linux (JDK 17+ and Android SDK 36)", type: "code", cmd: "chmod +x gradlew\n./gradlew assembleDebug testDebugUnitTest lintDebug" },
                 { title: "Build on Windows PowerShell", type: "code", cmd: ".\\gradlew.bat assembleDebug testDebugUnitTest lintDebug" },
-                { title: "Development Status", type: "text", code: "Active development; not yet published on Google Play. Root / malware detection and portable backup / restore are not implemented. Settings / app-lock components currently have no dashboard entry point. Uninstalling or clearing app data deletes the vault; keep original copies of important documents." }
+                { title: "Project Status", type: "text", code: "Completed project; not yet published on Google Play. Root / malware detection and portable backup / restore are not included. Settings / app-lock components currently have no dashboard entry point. Uninstalling or clearing app data deletes the vault; keep original copies of important documents." }
+            ]
+        },
+        {
+            id: "school-erp",
+            slug: "school-erp",
+            title: "School ERP",
+            description: "A unified school management platform for administrators, teachers, students and parents. Coming soon.",
+            longDescription: "Coming soon. School ERP is being planned as a focused management platform for academic operations, attendance, fees, timetable, notices and communication across administrators, teachers, students and parents.",
+            techStack: ["Next.js", "TypeScript", "PostgreSQL", "Flutter"],
+            tools: ["Figma", "VS Code", "Git"],
+            status: "planned",
+            startDate: "2026-11-01",
+            customTimeline: "Coming Soon",
+            category: "Education Technology & ERP",
+            role: "Full Stack Developer",
+            team: "Upcoming Project",
+            highlights: ["School Operations", "Parent & Teacher Portals", "Coming Soon"],
+            features: [
+                {
+                    title: "Coming Soon",
+                    items: ["The School ERP project is currently being planned.", "Feature details and a live preview will be added after the project is ready."]
+                }
             ]
         },
         {

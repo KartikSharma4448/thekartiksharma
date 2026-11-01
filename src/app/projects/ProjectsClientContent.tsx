@@ -99,6 +99,7 @@ function ProjectListItem({
     const mouseX = useMotionValue(0);
     const mouseY = useMotionValue(0);
     const isOngoing = project.status === 'ongoing';
+    const isComingSoon = project.status === 'planned';
     const displayIndex = String(index + 1).padStart(2, '0');
     const rafRef = useRef<number | null>(null);
 
@@ -177,11 +178,13 @@ function ProjectListItem({
                             </motion.h3>
                             <span className={cn(
                                 "shrink-0 px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider",
-                                isOngoing
-                                    ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30"
-                                    : "bg-blue-500/15 text-blue-600 dark:text-blue-400 border border-blue-500/30"
+                                isComingSoon
+                                    ? "bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30"
+                                    : isOngoing
+                                        ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30"
+                                        : "bg-blue-500/15 text-blue-600 dark:text-blue-400 border border-blue-500/30"
                             )}>
-                                {isOngoing ? 'ongoing' : 'done'}
+                                {isComingSoon ? 'coming soon' : isOngoing ? 'ongoing' : 'done'}
                             </span>
                         </div>
                         <p className="text-muted-foreground text-sm sm:text-base truncate max-w-2xl hidden sm:block">{project.description}</p>

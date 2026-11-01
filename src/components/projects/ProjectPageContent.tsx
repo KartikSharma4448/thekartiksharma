@@ -176,6 +176,7 @@ export function ProjectPageContent({ project, isLowPowerMode }: { project: Proje
     const tCommon = useTranslations('common');
     const router = useRouter();
     const isOngoing = project.status === 'ongoing';
+    const isComingSoon = project.status === 'planned';
     const [selectedImage, setSelectedImage] = useState<string | null>(null);
     const scrollContainerRef = useRef<HTMLDivElement>(null);
 
@@ -219,8 +220,8 @@ export function ProjectPageContent({ project, isLowPowerMode }: { project: Proje
                     <div className="w-full">
                         {/* Status Badge */}
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-6 border bg-secondary/10 dark:bg-secondary/5 border-black/20 dark:border-border/40 text-muted-foreground">
-                            <span className={cn("w-2 h-2 rounded-full", isOngoing ? "bg-emerald-500 animate-pulse" : "bg-blue-500")} />
-                            {isOngoing ? t('status.ongoing') : t('status.completed')}
+                            <span className={cn("w-2 h-2 rounded-full", isComingSoon ? "bg-violet-500 animate-pulse" : isOngoing ? "bg-emerald-500 animate-pulse" : "bg-blue-500")} />
+                            {isComingSoon ? 'Coming Soon' : isOngoing ? t('status.ongoing') : t('status.completed')}
                         </div>
 
                         {/* Full Width Layout for Title */}
