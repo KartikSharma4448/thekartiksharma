@@ -152,7 +152,7 @@ export const ScrollVelocity: React.FC<ScrollVelocityProps> = ({
             >
                 <motion.div
                     className={cn("flex whitespace-nowrap text-center font-sans font-bold tracking-[-0.02em] drop-shadow-sm", scrollerClassName)}
-                    style={{ x, ...scrollerStyle }}
+                    style={{ x, ...scrollerStyle } as any}
                 >
                     {Array.from({ length: numCopies! }).map((_, i) => (
                         <span

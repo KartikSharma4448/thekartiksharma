@@ -58,8 +58,8 @@ export const TechConstellation = ({ items, className }: TechConstellationProps) 
                         stroke="currentColor"
                         className="text-primary"
                         strokeWidth="1"
-                        initial={{ pathLength: 0 }}
-                        animate={{ pathLength: 1 }}
+                        initial={{ pathLength: 0 } as any}
+                        animate={{ pathLength: 1 } as any}
                         transition={{ duration: 2, delay: i * 0.05 }}
                     />
                 ))}

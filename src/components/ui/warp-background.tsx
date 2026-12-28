@@ -41,7 +41,7 @@ const Beam = ({
           "--width": `${width}`,
           "--aspect-ratio": `${ar}`,
           "--background": `linear-gradient(to top, hsl(${hue} 50% 65% / 0.8), transparent)`,
-        } as React.CSSProperties
+        } as any
       }
       className="absolute top-0 left-[var(--x)] [aspect-ratio:1/var(--aspect-ratio)] [width:var(--width)] [background-image:var(--background)] mix-blend-screen opacity-70"
       initial={{ y: "100cqmax", x: "-50%" }}

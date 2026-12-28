@@ -213,8 +213,8 @@ function StatsVisual({ categoryStats }: { categoryStats: { name: string, count: 
                       strokeWidth="1"
                       strokeLinecap="round"
                       strokeLinejoin="round"
-                      initial={{ pathLength: 0 }}
-                      animate={{ pathLength: 1 }}
+                      initial={{ pathLength: 0 } as any}
+                      animate={{ pathLength: 1 } as any}
                       transition={{ duration: 0.8, delay: 0.2 + i * 0.15, ease: "easeOut" }}
                     />
                     {(i === 0
