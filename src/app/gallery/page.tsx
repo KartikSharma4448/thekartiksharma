@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Visual Journey & Gallery | Kartik Sharma',
         description: 'Visual archive of milestones, hackathons, and moments.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {

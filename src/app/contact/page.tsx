@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Contact & Hire Kartik Sharma',
         description: 'Full Stack & MERN Developer based in Jaipur, India. Connect for project collaborations and engineering opportunities.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {

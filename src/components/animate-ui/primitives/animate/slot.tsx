@@ -62,9 +62,8 @@ function Slot<T extends HTMLElement = HTMLElement>({
   ref,
   ...props
 }: SlotProps<T>) {
-  if (!React.isValidElement(children)) return null;
-
-  const childType = children.type;
+  const isValid = React.isValidElement(children);
+  const childType = isValid ? children.type : null;
 
   // Check if it's already a motion component by checking for motion-specific properties
   const isAlreadyMotion =
@@ -86,6 +85,8 @@ function Slot<T extends HTMLElement = HTMLElement>({
     },
     [isAlreadyMotion, childType],
   );
+
+  if (!isValid) return null;
 
   const { ref: childRef, ...childProps } = children.props as AnyProps;
 

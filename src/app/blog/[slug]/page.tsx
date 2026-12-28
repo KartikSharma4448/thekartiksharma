@@ -71,7 +71,7 @@ export async function generateMetadata({
             card: 'summary_large_image',
             title,
             description: post.description,
-            creator: '@itszeromind',
+            creator: '@KartikS34404452',
             images: ['/profile.png'],
         },
         robots: {

@@ -49,6 +49,7 @@ export async function GET() {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({ query }),
+      next: { revalidate: 3600 },
     });
 
     const json = await res.json();
@@ -92,6 +93,7 @@ export async function GET() {
           Authorization: `Bearer ${GITHUB_TOKEN}`,
           'Content-Type': 'application/json',
         },
+        next: { revalidate: 1800 },
       });
 
       if (eventsRes.ok) {

@@ -64,6 +64,7 @@ export async function GET() {
     console.error("WakaTime API Error:", error);
     return NextResponse.json({ 
         error: "Failed to fetch WakaTime stats",
+        isFallback: true,
         startDate: "May 03, 2026",
         endDate: "May 09, 2026",
         dailyAverage: "2 hrs 33 mins",
@@ -71,7 +72,7 @@ export async function GET() {
         bestDay: { date: "May 09, 2026", text: "8 hrs 49 mins" },
         allTimeCoding: "1131 hrs",
         languages: [],
-        lastUpdate: "12 hours ago"
-    });
+        lastUpdate: "Unavailable"
+    }, { status: 502 });
   }
 }

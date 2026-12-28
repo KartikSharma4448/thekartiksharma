@@ -124,7 +124,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Kartik Sharma — Full Stack & Flutter Developer | Jaipur, India',
         description: 'Hire Kartik Sharma for scalable web applications, Flutter mobile apps, Next.js full-stack systems, and AI backends.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {
@@ -205,6 +205,7 @@ const jsonLd = {
             sameAs: [
                 'https://github.com/KartikSharma4448',
                 'https://linkedin.com/in/kartik-sharma06',
+                'https://x.com/KartikS34404452',
                 'https://instagram.com/itszeromind',
                 'https://codeuppath.com',
                 'https://play.google.com/store/apps/details?id=app.todoup',

@@ -69,7 +69,7 @@ export default function BlogPortalFooter({ isLowPowerMode }: { isLowPowerMode?: 
                                 onMouseLeave={() => handleHover(null)}
                             >
                                 <span className="font-mono text-xs text-muted-foreground w-24 mb-4 md:mb-0">
-                                    0{index + 1} //
+                                    0{index + 1} {'//'}
                                 </span>
 
                                 <div className="flex-1">

@@ -8,7 +8,11 @@ export async function GET() {
     }
 
     try {
-        const response = await fetch(`https://wakatime.com/api/v1/users/current/stats/last_7_days?api_key=${apiKey}`, {
+        const auth = Buffer.from(apiKey).toString('base64');
+        const response = await fetch('https://wakatime.com/api/v1/users/current/stats/last_7_days', {
+            headers: {
+                Authorization: `Basic ${auth}`,
+            },
             next: { revalidate: 3600 }
         });
 

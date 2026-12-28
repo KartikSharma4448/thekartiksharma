@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Engineering Blog | Kartik Sharma',
         description: 'Technical articles on Next.js, AI, and full-stack software engineering.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {

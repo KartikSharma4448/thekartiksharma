@@ -2,28 +2,37 @@ import type { Metadata } from 'next';
 import { ProjectsClientContent } from './ProjectsClientContent';
 import { portfolioData } from '@/data/portfolio';
 
+const projectCount = portfolioData.projects?.length || 0;
+const completedCount = (portfolioData.projects || []).filter((p) => p.status === 'completed').length;
+
 export const metadata: Metadata = {
-    title: { absolute: 'Projects & Case Studies | Kartik Sharma | Full Stack & AI Developer' },
-    description: "Explore Kartik Sharma's projects: My Purse offline Android vault, VCC ERP, Rajasthali Travel, Veyfolio resume builder, Aegis Care and RestroQR.",
+    title: { absolute: `Projects & Case Studies (${completedCount}+ Shipped) | Kartik Sharma` },
+    description: `Explore ${projectCount} projects by Kartik Sharma: My Purse offline Android vault, VCC ERP, Rajasthali Travel & Fleet, Veyfolio resume builder, RestroQR, TodoUp, Aegis Care, KidzGPT, CodeUpPath & more.`,
     keywords: [
         'Kartik Sharma Projects',
+        'Kartik Sharma Case Studies',
         'My Purse Offline Android Wallet',
         'Kotlin Jetpack Compose Document Vault',
         'VCC ERP Coaching Institute Management',
         'Rajasthali Travel Fleet Management System',
-        'Veyfolio Resume Builder',
-        'Aegis Care Blockchain Healthcare',
-        'KidzGPT AI Assistant',
-        'TodoUp Flutter Productivity App',
-        'RestroQR Digital Menu System',
-        'Full Stack Case Studies',
+        'Rajasthali Tours Website',
+        'Veyfolio Resume Builder ATS Checker',
+        'Aegis Care Blockchain Healthcare Algorand',
+        'KidzGPT AI 3D Learning Assistant',
+        'TodoUp Flutter Play Store App',
+        'RestroQR Digital QR Menu Ordering',
+        'Task Tracker MERN CRUD App',
+        'HOPE-PAWS Animal Road Safety Platform',
+        'Sploink AI VS Code Extension',
+        'AutoMagic Vision Hand Tracking OpenCV',
+        'CodeUpPath Tech Opportunity Platform',
+        'School ERP Next.js Flutter',
+        'Full Stack Case Studies India',
         'MERN Stack Projects',
         'Next.js Production Applications',
-        'FastAPI Python Microservices',
+        'FastAPI Python Projects',
         'Flutter Mobile App Portfolio',
-        'PostgreSQL Scalable Architectures',
-        'Software Architecture Case Studies',
-        'Kartik Sharma Developer Portfolio'
+        'PostgreSQL Supabase Architectures',
     ],
     authors: [{ name: 'Kartik Sharma', url: 'https://thekartiksharma.in' }],
     creator: 'Kartik Sharma',
@@ -33,25 +42,25 @@ export const metadata: Metadata = {
     },
     openGraph: {
         type: 'website',
-        locale: 'en_US',
+        locale: 'en_IN',
         url: 'https://thekartiksharma.in/projects',
-        title: 'Projects & Case Studies | Kartik Sharma | Full Stack & AI Systems',
-        description: 'Explore web platforms, Kotlin Android and Flutter mobile apps, and AI systems built by Kartik Sharma, including the open-source My Purse offline vault.',
+        title: `Projects & Case Studies (${completedCount}+ Shipped) | Kartik Sharma`,
+        description: `Browse ${completedCount} completed and ${projectCount - completedCount} planned software engineering case studies by Kartik Sharma — web platforms, Flutter & Kotlin apps, AI systems, and ERPs.`,
         siteName: 'Kartik Sharma Portfolio',
         images: [
             {
                 url: '/profile.png',
                 width: 1200,
                 height: 630,
-                alt: 'Kartik Sharma - Full Stack & AI Systems Projects',
+                alt: 'Kartik Sharma — Full Stack, Mobile & AI Projects',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Projects & Case Studies | Kartik Sharma',
-        description: 'Explore full-stack platforms, Android and Flutter mobile apps, and the open-source My Purse offline vault built by Kartik Sharma.',
-        creator: '@itszeromind',
+        title: `Projects & Case Studies (${completedCount}+ Shipped) | Kartik Sharma`,
+        description: `Explore ${projectCount} web, mobile & AI projects including My Purse, VCC ERP, RestroQR, Veyfolio, Rajasthali Fleet & TodoUp.`,
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {
@@ -69,24 +78,63 @@ export const metadata: Metadata = {
 
 const projectsJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'Projects & Case Studies by Kartik Sharma',
-    url: 'https://thekartiksharma.in/projects',
-    description: 'Curated collection of production projects, web platforms, and mobile apps engineered by Kartik Sharma.',
-    isPartOf: {
-        '@type': 'WebSite',
-        name: 'Kartik Sharma Portfolio',
-        url: 'https://thekartiksharma.in'
-    },
-    hasPart: (portfolioData.projects || []).map((project) => ({
-        '@type': 'SoftwareApplication',
-        name: project.title,
-        description: project.description,
-        applicationCategory: project.applicationCategory || 'WebApplication',
-        operatingSystem: project.operatingSystem || 'Cross-platform',
-        sameAs: project.repoUrl,
-        url: `https://thekartiksharma.in/projects/${project.slug}`
-    }))
+    '@graph': [
+        {
+            '@type': 'CollectionPage',
+            '@id': 'https://thekartiksharma.in/projects#collection',
+            name: 'Projects & Case Studies by Kartik Sharma',
+            url: 'https://thekartiksharma.in/projects',
+            description: `Curated portfolio of ${projectCount} software projects (${completedCount} completed) spanning full-stack web apps, Flutter & Kotlin mobile apps, ERPs, blockchain, and AI systems built by Kartik Sharma.`,
+            inLanguage: 'en-IN',
+            isPartOf: {
+                '@id': 'https://thekartiksharma.in/#website',
+            },
+            author: {
+                '@id': 'https://thekartiksharma.in/#person',
+            },
+            mainEntity: {
+                '@type': 'ItemList',
+                numberOfItems: projectCount,
+                itemListElement: (portfolioData.projects || []).map((project, index) => ({
+                    '@type': 'ListItem',
+                    position: index + 1,
+                    item: {
+                        '@type': 'SoftwareApplication',
+                        name: project.title,
+                        description: project.description,
+                        applicationCategory: project.applicationCategory || 'WebApplication',
+                        operatingSystem: project.operatingSystem || 'Cross-platform',
+                        image: project.image
+                            ? `https://thekartiksharma.in${project.image}`
+                            : 'https://thekartiksharma.in/profile.png',
+                        softwareRequirements: project.techStack?.join(', '),
+                        sameAs: project.repoUrl,
+                        url: `https://thekartiksharma.in/projects/${project.slug}`,
+                        author: {
+                            '@id': 'https://thekartiksharma.in/#person',
+                        },
+                    },
+                })),
+            },
+        },
+        {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+                {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://thekartiksharma.in',
+                },
+                {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Projects',
+                    item: 'https://thekartiksharma.in/projects',
+                },
+            ],
+        },
+    ],
 };
 
 export default function ProjectsPage() {

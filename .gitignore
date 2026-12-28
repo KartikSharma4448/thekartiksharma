@@ -45,5 +45,6 @@ next-env.d.ts
 
 # OS
 Thumbs.db
+desktop.ini
 
 package-lock.json

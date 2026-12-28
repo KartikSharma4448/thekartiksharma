@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Work Experience & Engineering Roles | Kartik Sharma',
         description: 'Frontend Developer at Sploink, PRANAG AI Developer at PetsGo, and Web Developer at Anukriti Prakashan.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {

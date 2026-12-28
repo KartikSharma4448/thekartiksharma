@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     title: 'About Kartik Sharma | Full Stack & MERN Developer',
     description: 'Explore Kartik Sharma\'s background, 4 paid industry roles, Flutter expertise, and 15+ shipped production platforms.',
     images: ['/profile.png'],
-    creator: '@itszeromind',
+    creator: '@KartikS34404452',
   },
   robots: {
     index: true,

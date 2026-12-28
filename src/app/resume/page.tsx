@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Resume & CV | Kartik Sharma',
         description: 'Official resume of Kartik Sharma, Full Stack & MERN Stack Developer.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {

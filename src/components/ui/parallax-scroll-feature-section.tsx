@@ -14,7 +14,7 @@ export const ParallaxScrollFeatureSection = () => {
             title: "Intelligence Systems",
             subtitle: "AI & DATA SCIENCE",
             description: "Specializing in architecting autonomous systems and intelligence-driven platforms. From fine-tuning LLMs and engineering RAG architectures to developing deep learning models for Computer Vision and NLP.",
-            imageUrl: '/feature/feature1.webp',
+            imageUrl: '/placeholder.svg',
             reverse: false,
             skills: ["LLM Fine-tuning", "RAG Systems", "Deep Learning", "Computer Vision", "MLOps", "Data Analytics"]
         },
@@ -23,7 +23,7 @@ export const ParallaxScrollFeatureSection = () => {
             title: "Scalable Systems",
             subtitle: "SOFTWARE DEVELOPMENT",
             description: "Building the foundation for resilient digital ecosystems. I engineer full-stack solutions with a focus on system architecture, modular design, and high-performance backends using Go, Next.js, and Python.",
-            imageUrl: '/feature/feature2.webp',
+            imageUrl: '/placeholder.svg',
             reverse: true,
             skills: ["System Architecture", "Full-Stack Dev", "Docker & K8s", "API Design", "DevOps", "Software Design"]
         },
@@ -32,7 +32,7 @@ export const ParallaxScrollFeatureSection = () => {
             title: "Strategic Innovation",
             subtitle: "SOFT SKILLS & LEADERSHIP",
             description: "Translating complex technical requirements into impactful business solutions through systemic thinking, strategic leadership, and clear communication within cross-functional teams.",
-            imageUrl: '/feature/feature3.webp',
+            imageUrl: '/placeholder.svg',
             reverse: false,
             skills: ["Systemic Thinking", "Leadership", "Problem Solving", "Teamwork", "Communication", "Research"]
         }
@@ -48,24 +48,30 @@ export const ParallaxScrollFeatureSection = () => {
     const scroll2 = useScroll({ target: sectionRefs[1], offset: ["start 85%", "end 15%"] }).scrollYProgress;
     const scroll3 = useScroll({ target: sectionRefs[2], offset: ["start 85%", "end 15%"] }).scrollYProgress;
 
-    const rawScrolls = [scroll1, scroll2, scroll3];
-
     // Lighter, GPU-accelerated animations to eliminate delay
-    const opacityContents = rawScrolls.map(progress =>
-        useTransform(progress, [0.05, 0.3, 0.7, 0.95], [0, 1, 1, 0])
-    );
+    const opacityContents = [
+        useTransform(scroll1, [0.05, 0.3, 0.7, 0.95], [0, 1, 1, 0]),
+        useTransform(scroll2, [0.05, 0.3, 0.7, 0.95], [0, 1, 1, 0]),
+        useTransform(scroll3, [0.05, 0.3, 0.7, 0.95], [0, 1, 1, 0]),
+    ];
 
-    const translateContents = rawScrolls.map(progress =>
-        useTransform(progress, [0, 1], [80, -80])
-    );
+    const translateContents = [
+        useTransform(scroll1, [0, 1], [80, -80]),
+        useTransform(scroll2, [0, 1], [80, -80]),
+        useTransform(scroll3, [0, 1], [80, -80]),
+    ];
 
-    const imageY = rawScrolls.map(progress =>
-        useTransform(progress, [0, 1], [-40, 40])
-    );
+    const imageY = [
+        useTransform(scroll1, [0, 1], [-40, 40]),
+        useTransform(scroll2, [0, 1], [-40, 40]),
+        useTransform(scroll3, [0, 1], [-40, 40]),
+    ];
 
-    const scales = rawScrolls.map(progress =>
-        useTransform(progress, [0.05, 0.3, 0.7, 0.95], [0.9, 1, 1, 0.9])
-    );
+    const scales = [
+        useTransform(scroll1, [0.05, 0.3, 0.7, 0.95], [0.9, 1, 1, 0.9]),
+        useTransform(scroll2, [0.05, 0.3, 0.7, 0.95], [0.9, 1, 1, 0.9]),
+        useTransform(scroll3, [0.05, 0.3, 0.7, 0.95], [0.9, 1, 1, 0.9]),
+    ];
 
     return (
         <div className="relative z-20 bg-background dark:bg-black transition-colors duration-500 overflow-visible isolate">

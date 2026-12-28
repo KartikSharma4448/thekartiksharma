@@ -55,7 +55,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Technical Skills & Tech Stack | Kartik Sharma',
         description: 'Frontend, backend, Flutter, and AI technologies mastered by Kartik Sharma.',
-        creator: '@itszeromind',
+        creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
     robots: {
