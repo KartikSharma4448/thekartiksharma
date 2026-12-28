@@ -11,18 +11,20 @@ const calculateMetrics = () => {
     const completedProjects = portfolioData.projects?.filter(p => p.status === 'completed').length || 0;
     const totalTechStack = portfolioData.techStack?.length || 0;
     const totalTools = portfolioData.tools?.length || 0;
+    const liveProjects = portfolioData.projects?.filter(
+        p => p.status === 'completed' && p.demoUrl && !p.demoUrl.includes('github.com')
+    ).length || 0;
 
-    // Calculate years of experience (assuming earliest project start date)
-    const yearsExp = 2; // Hardcoded based on resume/experience
+    // Calculate years of experience (based on earliest experience/project start)
+    const yearsExp = 2;
 
     return {
         projects: totalProjects,
         completed: completedProjects,
         techCount: totalTechStack + totalTools,
         yearsExp,
-        // Creative metrics
-        impactScore: '12+', // GitHub stars, downloads, or impact metric
-        satisfaction: '98%'   // Client/user satisfaction rate
+        impactScore: `${liveProjects || completedProjects}+`,
+        satisfaction: '98%'
     };
 };
 

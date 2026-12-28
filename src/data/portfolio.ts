@@ -137,7 +137,7 @@ export const portfolioData: PortfolioData = {
             title: "VCC ERP – Coaching Institute Management",
             description: "Production-ready ERP for coaching institutes. Flutter mobile app for students (attendance, fees, quizzes, AI tutor, timetable) & teachers (class management, mark attendance). Next.js admin dashboard with full CRUD, analytics, CSV export, and role-based access. NestJS REST API with JWT auth and Prisma ORM on Supabase.",
             longDescription: "VCC (Vinayak Coaching Classes) ERP is a comprehensive, multi-platform institute management system. Students and teachers interact via a high-performance Flutter Android mobile application, while administrators oversee institute operations through an Apple-inspired Next.js 16 web dashboard. Powered by a robust NestJS 11 backend with Prisma ORM on Supabase PostgreSQL, the system features automated attendance tracking, fee receipts, subject-wise digital document distribution, online MCQ quizzes, an AI Tutor powered by NVIDIA NIM Llama 3.1, and deep academic analytics.",
-            image: "/Projects/ERP App/Student - Dashboard.jpeg",
+            image: "/Projects/ERP App/poster.jpg",
             techStack: [
                 "Flutter 3.41",
                 "Dart 3.11",
@@ -161,7 +161,7 @@ export const portfolioData: PortfolioData = {
             ],
             status: "completed",
             demoUrl: "https://vcc-admin-panel.vercel.app",
-            repoUrl: "https://github.com/KartikSharma4448",
+            repoUrl: "https://github.com/KartikSharma4448/vcc-erp",
             startDate: "2026-06-01",
             endDate: "2026-06-30",
             customTimeline: "Jun 2026",
@@ -244,6 +244,7 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
+                "/Projects/ERP App/poster.jpg",
                 "/Projects/ERP App/Student - Dashboard.jpeg",
                 "/Projects/ERP App/App login Page.jpeg",
                 "/Projects/ERP App/Student - Home Page.jpeg",
@@ -264,7 +265,7 @@ export const portfolioData: PortfolioData = {
             title: "Rajasthali – Travel & Fleet Management System",
             description: "Complete travel management ecosystem. Flutter app for drivers (live GPS tracking, speedometer, road navigation, auto-start tours, SOS alerts) & clients (track tours live). Next.js admin panel for fleet tracking, HR, payroll, attendance & analytics. All at ₹0/month cost using Supabase backend with Realtime updates.",
             longDescription: "Rajasthali Traveling System is an end-to-end travel and fleet operations ecosystem custom built for Rajasthali Tours, Rajasthan. It pairs a Flutter mobile application for drivers and passengers with an enterprise Next.js 16 administration portal. Key capabilities include background GPS fleet tracking with 10-second Supabase Realtime updates, OSRM turn-by-turn driving navigation, real-time speedometer with overspeed sirens (>80 km/h), automated tour lifecycle triggers, full HR & payroll management with automated absence deductions, and public shareable tracking links — operating at ₹0/month infrastructure cost.",
-            image: "/Projects/Tours&fleet Management App/Admin - Dashboard.png",
+            image: "/Projects/Tours&fleet Management App/poster.jpg",
             techStack: [
                 "Flutter 3.7+",
                 "Dart",
@@ -288,7 +289,7 @@ export const portfolioData: PortfolioData = {
             ],
             status: "completed",
             demoUrl: "https://rajasthali-admin.vercel.app",
-            repoUrl: "https://github.com/KartikSharma4448",
+            repoUrl: "https://github.com/KartikSharma4448/Rajasthali-Traveling-System",
             startDate: "2026-06-01",
             endDate: "2026-06-30",
             customTimeline: "Jun 2026",
@@ -367,6 +368,10 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
+                "/Projects/Tours&fleet Management App/poster.jpg",
+                "/Projects/Tours&fleet Management App/admin-dashboard-new.jpg",
+                "/Projects/Tours&fleet Management App/admin-tours-new.jpg",
+                "/Projects/Tours&fleet Management App/admin-tracking-new.jpg",
                 "/Projects/Tours&fleet Management App/Admin - Dashboard.png",
                 "/Projects/Tours&fleet Management App/Driver - Dashboard.jpg",
                 "/Projects/Tours&fleet Management App/Driver - Active Tour.jpg",
@@ -388,7 +393,7 @@ export const portfolioData: PortfolioData = {
             title: "Veyfolio – Resume Builder & ATS Keyword Checker",
             description: "Free resume workspace with live preview, two ATS-friendly templates, browser autosave, project sections and selectable-text PDF export. Built with React and FastAPI, with optional AI wording suggestions.",
             longDescription: "Veyfolio, previously CVCraft, is a focused resume workspace built with React and FastAPI. Personal details, professional title, experience, education, skills and projects stay connected to a live preview. Users choose ATS Professional or ATS Clean, retain drafts in browser storage and export selectable-text PDFs with matching layouts and page breaks. Job-description keyword checks and optional NVIDIA-powered wording suggestions support editing without requiring signup or a database. Keyword scores are guidance, not a guarantee of passing an employer's ATS.",
-            image: "/Projects/Veyfolio/home-desktop.jpg",
+            image: "/Projects/Veyfolio/poster.jpg",
             techStack: [
                 "FastAPI",
                 "React 18",
@@ -479,6 +484,7 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
+                "/Projects/Veyfolio/poster.jpg",
                 "/Projects/Veyfolio/editor-desktop.jpg",
                 "/Projects/Veyfolio/home-desktop.jpg",
                 "/Projects/Veyfolio/editor-mobile.jpg"
@@ -490,7 +496,7 @@ export const portfolioData: PortfolioData = {
             title: "Aegis Care – Blockchain Healthcare System",
             description: "Decentralized healthcare platform on Algorand blockchain with role-based smart contracts (patients, doctors, admins) and IPFS-based tamper-proof medical record and prescription storage using content identifiers.",
             longDescription: "Aegis Care is a decentralized healthcare management system engineered on the Algorand blockchain. It replaces vulnerable centralized electronic health records with cryptographically signed, immutable smart contracts and distributed IPFS storage. Patients maintain sovereign ownership over their medical records, granting temporary, revocable access to certified practitioners. The platform eliminates medical prescription forgery and ensures HIPAA-compliant data integrity.",
-            image: "/profile.png",
+            image: "/Projects/Aegis-Care/poster.jpg",
             techStack: [
                 "Algorand",
                 "Python (PyTeal / Beaker)",
@@ -508,7 +514,7 @@ export const portfolioData: PortfolioData = {
                 "Git"
             ],
             status: "completed",
-            demoUrl: "https://github.com/KartikSharma4448/Aegiscare",
+            demoUrl: "https://aegis-care.vedaangsharma.dev/",
             repoUrl: "https://github.com/KartikSharma4448/Aegiscare",
             startDate: "2026-06-01",
             endDate: "2026-06-30",
@@ -563,79 +569,106 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
-                "/profile.png"
+                "/Projects/Aegis-Care/poster.jpg",
+                "/Projects/Aegis-Care/hero.jpg",
+                "/Projects/Aegis-Care/primitives.png"
             ]
         },
         {
             id: "p07-kidzgpt",
             slug: "kidzgpt-ai-3d-learning-assistant",
-            title: "KidzGPT – AI 3D Learning Assistant",
-            description: "AI learning assistant for children with interactive 3D animated characters, real-time voice and text AI conversations using LLM APIs, and gamified educational experience. Built for a freelance client.",
-            longDescription: "KidzGPT is an interactive 3D AI learning companion crafted for young learners. It brings educational topics to life through a responsive 3D animated character rendered via Three.js and React Three Fiber. Children can speak directly to the character using the Web Speech API and receive child-safe, curriculum-tailored explanations, voice narration, and gamified quizzes.",
-            image: "/profile.png",
+            title: "KidzGPT – Interactive Learning Platform for Classes 1–12",
+            description: "Interactive learning platform for Classes 1–12 built with Next.js 16, React 19, TypeScript, Better Auth, and Prisma 7 + Neon PostgreSQL. Features 52 CBSE Class 7 chapters, 260 interactive MCQs, animated 720p Hinglish videos, multi-learner onboarding, and an admin content manager.",
+            longDescription: "KidzGPT is a full-stack interactive learning platform for Classes 1–12 built with Next.js 16 (App Router), React 19, TypeScript, Better Auth, and Prisma 7 with Neon PostgreSQL. All 52 CBSE Class 7 chapters across 6 subjects (Civics, English, Geography, History, Mathematics, and Science) are populated in PostgreSQL with full stories and 260 interactive MCQs. It includes an inline HTML5 player with 4 complete 16:9 HD (1280×720) animated Hinglish chapter videos, a redesigned one-by-one 'Save & Check → Next' quiz experience, dedicated course detail workspace with downloadable notes and local Study Notebook, guardian onboarding supporting multiple learners, and a role-protected Admin Content Manager.",
+            image: "/Projects/KidzGPT/poster.jpg",
             techStack: [
-                "React",
-                "Three.js",
-                "React Three Fiber",
-                "LLM APIs",
-                "Web Speech API",
-                "Framer Motion",
-                "Tailwind CSS"
+                "Next.js 16",
+                "React 19",
+                "TypeScript 5.9",
+                "Prisma 7.10",
+                "Neon PostgreSQL",
+                "Better Auth",
+                "Nodemailer",
+                "Zod",
+                "Sharp",
+                "Lucide Icons"
             ],
             tools: [
                 "VS Code",
-                "Blender (GLTF models)",
-                "Git",
-                "Chrome DevTools"
+                "Docker Compose",
+                "Playwright",
+                "Vercel",
+                "Git"
             ],
             status: "completed",
-            demoUrl: "https://github.com/KartikSharma4448/KidZ-GPT",
-            repoUrl: "https://github.com/KartikSharma4448/KidZ-GPT",
-            startDate: "2026-05-01",
-            endDate: "2026-05-31",
-            customTimeline: "May 2026",
+            demoUrl: "https://kidzgptprototype.vercel.app",
+            repoUrl: "https://github.com/KartikSharma4448/KIDZGPTPUBLIC",
+            startDate: "2026-12-04",
+            endDate: "2026-12-05",
+            customTimeline: "Dec 2026",
             highlights: [
-                "Real-time 3D Character Animation",
-                "Web Speech Voice Interaction",
-                "Kid-Safe LLM Prompt Guardrails",
-                "Gamified Learning Quizzes"
+                "52 Class 7 Chapters & 260 MCQs",
+                "4 Animated 720p Hinglish Videos",
+                "Better Auth + Prisma 7 & Neon Postgres",
+                "Admin Content Manager & Multi-Learner"
             ],
-            category: "AI & 3D Interactive",
-            role: "Lead Frontend & 3D Interactive Developer",
-            team: "Freelance Engagement",
+            category: "AI & Full Stack EdTech",
+            role: "Full Stack Developer",
+            team: "Freelance / Prototype Engagement",
             features: [
                 {
-                    title: "3D Animation & Interactivity",
+                    title: "Database-Backed Class 7 Syllabus & Quizzes",
                     items: [
-                        "**React Three Fiber World:** Optimized 3D model rigging with procedural lip-sync and idle eye-tracking animations",
-                        "**Interactive Touch:** Character responds to cursor movements, touch gestures, and conversational mood shifts",
-                        "**Lightweight Rendering:** Optimized GLTF meshes maintaining 60 FPS across mobile and desktop browsers"
+                        "**52 CBSE Class 7 Chapters:** Complete lessons across Civics (4), English (10), Geography (5), History (7), Mathematics (13), and Science (13)",
+                        "**260 Interactive MCQs:** 5 questions per chapter with 4 options and detailed explanations stored in PostgreSQL (`syllabus_items`)",
+                        "**One-by-One Quiz Flow:** Step pills (1–5), progress bar, 'Save & Check Answer' with instant explanation feedback, Score Summary, and Retake Quiz"
                     ]
                 },
                 {
-                    title: "Voice AI & Kid-Safe Safeguards",
+                    title: "Animated Hinglish Chapter Videos & Study Workspace",
                     items: [
-                        "**Two-Way Speech:** Real-time voice recognition and natural speech synthesis via browser Web Speech APIs",
-                        "**Curriculum Guardrails:** Custom LLM system prompts enforcing age-appropriate, encouraging, and educational responses",
-                        "**Interactive Quizzes:** Dynamic trivia games with visual rewards and positive reinforcement feedback loops"
+                        "**4 HD Animated Videos:** 1280×720 24fps Hinglish lessons (Three Questions, Nutrition in Plants, Electric Current, and Integers) with inline HTML5 player",
+                        "**Courses & Course Detail Flow:** Subject filters, book accordions, search, sibling chapter navigation, downloadable `.txt` notes, and local browser Study Notebook",
+                        "**Multi-Learner Selection:** Supports guardian accounts managing up to 10 learner profiles with dedicated `/onboarding` flow"
+                    ]
+                },
+                {
+                    title: "Auth, Security & Admin Content Manager",
+                    items: [
+                        "**Better Auth + Prisma 7:** Email verification, password reset via Nodemailer SMTP, optional Google/Microsoft OAuth, and protected learning routes",
+                        "**Admin Dashboard (`/admin`):** Role-protected (`ADMIN` / `CONTENT_EDITOR`) management for syllabus chapters, stories, videos, games, quizzes, and student records",
+                        "**Prototype Separation:** Legacy sample screens remain isolated under `/demo/[page]` with a visible Sample Data banner"
                     ]
                 }
             ],
             challengesAndSolutions: [
                 {
-                    problem: "3D avatar rendering caused battery drain and stuttering on budget mobile devices.",
-                    solution: "Implemented adaptive Level-of-Detail (LOD) rendering and throttled animation tick loops when tab is in background, cutting GPU load by 60%."
+                    problem: "Managing structured multi-subject syllabus content, video lessons, and multi-learner authentication cleanly without leaking sample data into live routes.",
+                    solution: "Migrated live data to Neon PostgreSQL with Prisma 7 and Better Auth, protected all member/admin routes server-side, and isolated prototype screens under `/demo/[page]` with clear status boundaries."
                 }
             ],
             installation: [
                 {
-                    title: "1. Clone & Run Locally",
+                    title: "1. Clone & Install Dependencies (Node.js >= 22.12.0)",
                     type: "code",
-                    cmd: "git clone https://github.com/KartikSharma4448/KidZ-GPT.git\ncd KidZ-GPT\nnpm install\nnpm run dev"
+                    cmd: "git clone https://github.com/KartikSharma4448/KIDZGPTPUBLIC.git\ncd KIDZGPTPUBLIC\nnpm install"
+                },
+                {
+                    title: "2. Configure Environment & Database",
+                    type: "code",
+                    cmd: "# Set DATABASE_URL, BETTER_AUTH_SECRET, BETTER_AUTH_URL and SMTP_* in .env.local\nnpx --yes prisma@7.10.0 generate\nnpx --yes prisma@7.10.0 migrate deploy\nnode scripts/seed-class7-content.mjs"
+                },
+                {
+                    title: "3. Start Dev Server & Verify",
+                    type: "code",
+                    cmd: "npm run dev\n# Optional checks:\nnpx tsc --noEmit\nnpm run verify:auth"
                 }
             ],
             galleryImages: [
-                "/profile.png"
+                "/Projects/KidzGPT/poster.jpg",
+                "/Projects/KidzGPT/home.jpg",
+                "/Projects/KidzGPT/curricula.jpg",
+                "/Projects/KidzGPT/login.jpg"
             ]
         },
         {
@@ -832,7 +865,7 @@ export const portfolioData: PortfolioData = {
             title: "Task Tracker – Full Stack CRUD App",
             description: "Full-stack Task Tracker application with React, Node.js, Express, and MongoDB. Features CRUD operations, search, filtering, sorting, pagination, dark mode, toast notifications, and responsive design.",
             longDescription: "A robust full-stack task and project tracking web application built using the MERN stack. Designed with clean architectural separation between the React client and Express REST backend, it provides responsive task management, multi-field filtering (by status, priority, and date), full-text search, server-side pagination, toast alerts, and a polished dark/light mode UI.",
-            image: "/profile.png",
+            image: "/Projects/Task-Tracker/dashboard.png",
             techStack: [
                 "React",
                 "Node.js",
@@ -900,7 +933,7 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
-                "/profile.png"
+                "/Projects/Task-Tracker/dashboard.png"
             ]
         },
         {
@@ -909,7 +942,7 @@ export const portfolioData: PortfolioData = {
             title: "HOPE-PAWS – Animal & Road Safety Platform",
             description: "Next-generation smart platform to ensure animal and road safety using real-time reporting. Features incident reporting, service discovery, and transparent donation tracking.",
             longDescription: "HOPE-PAWS is a community-driven animal rescue and road safety web platform. It connects citizens encountering injured or distressed stray animals on highways with nearby veterinary clinics, NGO shelters, and ambulance services in real time. Features include geotagged incident reporting, automated route matching, and transparent donation tracking for animal medical care.",
-            image: "/profile.png",
+            image: "/Projects/Hope-Paws/poster.jpg",
             techStack: [
                 "TypeScript",
                 "React",
@@ -969,7 +1002,10 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
-                "/profile.png"
+                "/Projects/Hope-Paws/poster.jpg",
+                "/Projects/Hope-Paws/hero.jpg",
+                "/Projects/Hope-Paws/vet-directory.jpg",
+                "/Projects/Hope-Paws/emergency-form.png"
             ]
         },
         {
@@ -978,7 +1014,7 @@ export const portfolioData: PortfolioData = {
             title: "Rajasthali Tours – Company Website",
             description: "Professional company website for Rajasthali Tours with booking information, tour packages, and travel services showcase.",
             longDescription: "The official commercial web portal for Rajasthali Tours. Designed to showcase desert safari packages, heritage city tours across Jaipur, Jodhpur, Udaipur, and Jaisalmer, and luxury fleet rentals. Implements modern responsive design, high-resolution media galleries, fast page load speeds, interactive itinerary guides, and seamless booking enquiry channels.",
-            image: "/Projects/Tours&fleet Management App/Admin - Dashboard.png",
+            image: "/Projects/Rajasthali-Website/poster.jpg",
             techStack: [
                 "JavaScript",
                 "HTML5",
@@ -992,7 +1028,7 @@ export const portfolioData: PortfolioData = {
                 "Chrome DevTools"
             ],
             status: "completed",
-            demoUrl: "https://github.com/KartikSharma4448/Rajasthali-website",
+            demoUrl: "https://rajasthali-website-nqzl.vercel.app/",
             repoUrl: "https://github.com/KartikSharma4448/Rajasthali-website",
             startDate: "2026-06-21",
             endDate: "2026-06-27",
@@ -1030,7 +1066,10 @@ export const portfolioData: PortfolioData = {
                 }
             ],
             galleryImages: [
-                "/Projects/Tours&fleet Management App/Admin - Dashboard.png"
+                "/Projects/Rajasthali-Website/poster.jpg",
+                "/Projects/Rajasthali-Website/hero.jpg",
+                "/Projects/Rajasthali-Website/fleet.jpg",
+                "/Projects/Rajasthali-Website/certifications.png"
             ]
         },
         {

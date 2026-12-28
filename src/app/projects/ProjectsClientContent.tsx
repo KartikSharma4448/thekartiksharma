@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence, useMotionValue, useSpring, useMotionTemplate } from 'framer-motion';
 import { useLenis } from 'lenis/react';
 import { useTranslations } from 'next-intl';
-import { Search, X, Layers, ArrowRight, ArrowUpRight, Brain, Database, Globe } from 'lucide-react';
+import { Search, X, Layers, ArrowRight, ArrowUpRight, Brain, Database, Globe, Smartphone } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { portfolioData } from '@/data/portfolio';
 import { Project } from '@/types';
@@ -14,11 +14,10 @@ import { ProjectStats } from '@/components/sections/ProjectStats';
 import { usePerformance } from '@/hooks/usePerformance';
 import { ProjectPlaceholder, getPlaceholderImageUrl } from '@/components/projects/ProjectPlaceholder';
 import { DeferredMount } from '@/components/ui/DeferredMount';
-import { getProjectImages } from '@/app/actions/getProjectImages';
 
-type FilterType = 'all' | 'ongoing' | 'completed';
+type FilterType = 'all' | 'completed' | 'planned';
 
-// â”€â”€â”€ Magnetic Fill-Invert Button â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// --- Magnetic Fill-Invert Button ---
 function MagneticFillButton({
     children,
     onClick,
@@ -82,7 +81,7 @@ function MagneticFillButton({
     );
 }
 
-// â”€â”€â”€ Project List Item â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// --- Project List Item ---
 function ProjectListItem({
     project,
     onClick,
@@ -260,40 +259,46 @@ export function ProjectsClientContent() {
     const [selectedCategory, setSelectedCategory] = useState('All');
 
     const categories = [
-        { id: 'All',                    label: 'All Realms',           icon: Globe    },
-        { id: 'AI & Machine Learning',  label: 'Artificial Intelligence', icon: Brain },
-        { id: 'Software Engineering',   label: 'Software Architecture', icon: Database },
-        { id: 'More',                   label: 'More',                 icon: Layers   },
+        { id: 'All',        label: 'All Realms',       icon: Globe      },
+        { id: 'AI',         label: 'AI & Systems',     icon: Brain      },
+        { id: 'Full Stack', label: 'Full Stack & ERP', icon: Database   },
+        { id: 'Mobile',     label: 'Mobile & Android', icon: Smartphone },
+        { id: 'More',       label: 'Web3 & More',      icon: Layers     },
     ];
 
-    const [projects, setProjects] = useState(portfolioData.projects);
-
-    useEffect(() => {
-        const loadImages = async () => {
-            const updated = await Promise.all(
-                portfolioData.projects.map(async (project) => {
-                    try {
-                        const images = await getProjectImages(project.slug, project.title);
-                        if (images.length > 0) return { ...project, image: images[0] };
-                    } catch (e) {
-                        console.error("Failed to load images for", project.title, e);
-                    }
-                    return { ...project, image: project.image || getPlaceholderImageUrl(project.title) };
-                })
-            );
-            setProjects(updated);
-        };
-        loadImages();
-    }, []);
+    const projects = useMemo(
+        () =>
+            (portfolioData.projects || []).map((project) => ({
+                ...project,
+                image: project.image || getPlaceholderImageUrl(project.title),
+            })),
+        []
+    );
 
     const filteredProjects = useMemo(() => {
         let list = [...projects];
         if (selectedCategory !== 'All') {
-            if (selectedCategory === 'More') {
-                list = list.filter(p => p.category && ['IoT & Embedded', 'Blockchain', 'Creative Tech'].includes(p.category));
-            } else {
-                list = list.filter(p => p.category === selectedCategory);
-            }
+            list = list.filter((p) => {
+                const cat = (p.category || '').toLowerCase();
+                const tech = p.techStack.map((t) => t.toLowerCase());
+                if (selectedCategory === 'AI') {
+                    return cat.includes('ai') || cat.includes('computer vision') || cat.includes('developer tools');
+                }
+                if (selectedCategory === 'Full Stack') {
+                    return cat.includes('full stack') || cat.includes('erp') || cat.includes('web') || cat.includes('fleet');
+                }
+                if (selectedCategory === 'Mobile') {
+                    return (
+                        cat.includes('mobile') ||
+                        cat.includes('android') ||
+                        tech.some((t) => t.includes('flutter') || t.includes('kotlin'))
+                    );
+                }
+                if (selectedCategory === 'More') {
+                    return cat.includes('blockchain') || cat.includes('web3') || cat.includes('social impact');
+                }
+                return true;
+            });
         }
         if (searchQuery) {
             const q = searchQuery.toLowerCase();
@@ -337,8 +342,8 @@ export function ProjectsClientContent() {
 
     const filters: { key: FilterType; label: string }[] = [
         { key: 'all', label: t('filters.all') },
-        { key: 'ongoing', label: t('filters.ongoing') },
         { key: 'completed', label: t('filters.completed') },
+        { key: 'planned', label: 'Coming Soon' },
     ];
 
     const navigate = (slug: string) => {
@@ -375,6 +380,9 @@ export function ProjectsClientContent() {
                                     <div className="relative flex items-center bg-transparent rounded-xl hover:bg-white/5 overflow-hidden transition-colors">
                                         <Search className="absolute left-3 w-4 h-4 text-muted-foreground group-focus-within:text-primary transition-colors" />
                                         <input
+                                            id="projects-search"
+                                            name="projects-search"
+                                            aria-label="Search projects"
                                             type="text"
                                             placeholder="Search projects..."
                                             value={searchQuery}
@@ -382,7 +390,7 @@ export function ProjectsClientContent() {
                                             className="w-full pl-9 pr-8 py-2.5 bg-transparent text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none"
                                         />
                                         {searchQuery && (
-                                            <button onClick={() => setSearchQuery('')} className="absolute right-2 p-1 rounded-sm hover:bg-white/10 text-muted-foreground hover:text-foreground transition-colors">
+                                            <button aria-label="Clear search" onClick={() => setSearchQuery('')} className="absolute right-2 p-1 rounded-sm hover:bg-white/10 text-muted-foreground hover:text-foreground transition-colors">
                                                 <X className="w-3 h-3" />
                                             </button>
                                         )}

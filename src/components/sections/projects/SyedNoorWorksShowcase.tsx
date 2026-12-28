@@ -228,12 +228,14 @@ export function SyedNoorWorksShowcase({
 
                         {/* Search Box */}
                         <div className="flex flex-col gap-1.5 col-span-2 sm:flex-1 min-w-full sm:min-w-[200px]">
-                            <label className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+                            <label htmlFor="works-search" className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
                                 Search
                             </label>
                             <div className="relative flex items-center">
                                 <Search className="absolute left-3.5 w-3.5 sm:w-4 h-3.5 sm:h-4 text-neutral-400" />
                                 <input
+                                    id="works-search"
+                                    name="works-search"
                                     type="text"
                                     placeholder="Search by tech or title..."
                                     value={searchQuery}
@@ -242,6 +244,7 @@ export function SyedNoorWorksShowcase({
                                 />
                                 {searchQuery && (
                                     <button
+                                        aria-label="Clear search"
                                         onClick={() => setSearchQuery('')}
                                         className="absolute right-3 p-1 text-neutral-400 hover:text-neutral-900 dark:hover:text-white"
                                     >
