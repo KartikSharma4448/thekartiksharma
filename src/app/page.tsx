@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     title: {
         absolute: 'Kartik Sharma | Full Stack & MERN Developer | Flutter & AI Architect',
     },
-    description: 'Kartik Sharma is a Full Stack & MERN Developer, Flutter App Architect & AI Systems Builder from Jaipur, India. 4 paid roles, 14+ shipped projects including My Purse, VCC ERP, RestroQR, Veyfolio & TodoUp.',
+    description: 'Kartik Sharma is a Full Stack & MERN Developer, Flutter App Architect & AI Systems Builder from Jaipur, India. 4 paid roles, 15+ shipped projects including FIT 360 CLUB, My Purse, VCC ERP, RestroQR, Veyfolio & TodoUp.',
     keywords: [
         'Kartik Sharma',
         'thekartiksharma.in',
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
         'Hire Full Stack Developer Jaipur',
         'Freelance Web Developer India',
         'CodeUpPath Founder',
+        'FIT 360 CLUB Website',
         'My Purse Offline Android Wallet',
         'VCC ERP Coaching Management',
         'RestroQR Digital Menu',
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
         locale: 'en_IN',
         url: 'https://thekartiksharma.in',
         title: 'Kartik Sharma | Full Stack & MERN Developer | Flutter & AI Architect',
-        description: 'Explore 14+ shipped projects, engineering case studies, and 4 paid industry roles by Kartik Sharma across Next.js, React, FastAPI, Flutter, Kotlin, and PostgreSQL.',
+        description: 'Explore 15+ shipped projects, engineering case studies, and 4 paid industry roles by Kartik Sharma across Next.js, React, FastAPI, Flutter, Kotlin, and PostgreSQL.',
         siteName: 'Kartik Sharma Portfolio',
         images: [
             {
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Kartik Sharma | Full Stack, MERN & Flutter Developer',
-        description: '4 paid industry roles & 14+ shipped apps across Next.js, React, FastAPI, Flutter & Kotlin. Portfolio of Kartik Sharma, Jaipur, India.',
+        description: '4 paid industry roles & 15+ shipped apps across Next.js, React, FastAPI, Flutter & Kotlin. Portfolio of Kartik Sharma, Jaipur, India.',
         creator: '@KartikS34404452',
         images: ['/profile.png'],
     },

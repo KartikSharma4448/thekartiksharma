@@ -5,7 +5,7 @@ export const portfolioData: PortfolioData = {
         name: 'Kartik Sharma',
         title: 'Full Stack & MERN Stack Developer | AI-Driven Systems Builder',
         subtitle: 'Full Stack Developer • Mobile App Architect • MERN Engineer',
-        bio: 'Full Stack and MERN Stack Developer with hands-on experience building scalable web applications, cross-platform mobile apps, and production-ready management systems. Proficient in React, Next.js, FastAPI, Node.js, Flutter, and PostgreSQL. Delivered complete end-to-end platforms from scratch across internships and freelance engagements. Strong in REST API design, full-stack architecture, database management, and cross-platform application development. Proven across 4 paid roles and 14+ shipped projects including international freelance clients.',
+        bio: 'Full Stack and MERN Stack Developer with hands-on experience building scalable web applications, cross-platform mobile apps, and production-ready management systems. Proficient in React, Next.js, FastAPI, Node.js, Flutter, and PostgreSQL. Delivered complete end-to-end platforms from scratch across internships and freelance engagements. Strong in REST API design, full-stack architecture, database management, and cross-platform application development. Proven across 4 paid roles and 15+ shipped projects including international freelance clients.',
         avatar: '/kartik-sharma-profile-2026.png',
         location: 'Jaipur, India',
         email: 'kartikuma9261@gmail.com',
@@ -76,6 +76,82 @@ export const portfolioData: PortfolioData = {
                     title: "Coming Soon",
                     items: ["The School ERP project is currently being planned.", "Feature details and a live preview will be added after the project is ready."]
                 }
+            ]
+        },
+        {
+            id: "fit360club",
+            slug: "fit-360-club-fitness-website",
+            title: "FIT 360 CLUB – Gym & Fitness Club Website",
+            description: "Modern dark-themed fitness club website built for FIT 360 CLUB (Jagatpura, Jaipur). Features an interactive before/after transformation comparison slider, built-in BMI & Daily Calorie calculators, smooth scroll animations, and SEO-ready Vercel deployment.",
+            longDescription: "FIT 360 CLUB is a high-performance, dark-themed gym and fitness club landing page built for FIT 360 CLUB in Jagatpura, Jaipur. It showcases training programs, trainer profiles, pricing, and club highlights with responsive design, custom scroll reveal animations via Intersection Observers, an interactive before/after transformation comparison slider, built-in Fitness Tools (BMI & Daily Calorie calculators), a custom branded 404 page, PWA manifest & icons, and Vercel security headers.",
+            image: "/Projects/FIT360CLUB/poster.jpg",
+            techStack: [
+                "HTML5",
+                "CSS3",
+                "JavaScript",
+                "Tailwind CSS",
+                "Lucide Icons"
+            ],
+            tools: [
+                "VS Code",
+                "Vercel",
+                "Git"
+            ],
+            status: "completed",
+            demoUrl: "https://fit360club.vercel.app/",
+            repoUrl: "https://github.com/KartikSharma4448/FIT360CLUB",
+            startDate: "2026-11-01",
+            customTimeline: "November 2026",
+            highlights: [
+                "Interactive Before/After Slider",
+                "BMI & Daily Calorie Calculators",
+                "Dark-Themed Responsive UI",
+                "Vercel Security Headers & SEO"
+            ],
+            category: "Web Development",
+            role: "Frontend Developer",
+            team: "Client Engagement",
+            features: [
+                {
+                    title: "Interactive Fitness Showcase",
+                    items: [
+                        "**Before / After Comparison Slider:** Smooth interactive transformation slider highlighting member results",
+                        "**Fitness Calculators:** Built-in BMI and Daily Calorie requirement calculators in the Fitness Tools section",
+                        "**Programs, Trainers & Pricing:** Dedicated sections for training programs, certified trainers, membership plans, and Why Choose Us highlights"
+                    ]
+                },
+                {
+                    title: "Performance, SEO & Deployment",
+                    items: [
+                        "**Smooth Animations:** Custom scrollbar, text reveals, swoop animations, and Intersection Observer scroll effects",
+                        "**Production Ready:** Custom branded `404.html`, PWA `manifest.json`, multi-size favicons, `robots.txt`, and `sitemap.xml`",
+                        "**Vercel Edge Config:** Clean URLs and security headers configured via `vercel.json`"
+                    ]
+                }
+            ],
+            challengesAndSolutions: [
+                {
+                    problem: "Keeping rich visual sections, transformation slider, and scroll animations smooth without heavy framework overhead.",
+                    solution: "Engineered a lightweight vanilla JavaScript + Tailwind CSS architecture with Intersection Observers and clean static assets deployed on Vercel's edge network."
+                }
+            ],
+            installation: [
+                {
+                    title: "1. Clone & Preview Locally",
+                    type: "code",
+                    cmd: "git clone https://github.com/KartikSharma4448/FIT360CLUB.git\ncd FIT360CLUB\nnpx serve ."
+                },
+                {
+                    title: "2. Deploy to Vercel",
+                    type: "code",
+                    cmd: "npx vercel --prod"
+                }
+            ],
+            galleryImages: [
+                "/Projects/FIT360CLUB/poster.jpg",
+                "/Projects/FIT360CLUB/hero.jpg",
+                "/Projects/FIT360CLUB/transformation.jpg",
+                "/Projects/FIT360CLUB/why-choose-us.png"
             ]
         },
         {

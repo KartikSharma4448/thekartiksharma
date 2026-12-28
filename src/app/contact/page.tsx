@@ -2,23 +2,22 @@ import type { Metadata } from 'next';
 import { ContactClientContent } from './ContactClientContent';
 
 export const metadata: Metadata = {
-    title: 'Contact & Hire Kartik Sharma | Full Stack & MERN Developer | Jaipur',
-    description: 'Contact Kartik Sharma for full-time engineering roles, high-performance web development, Flutter app architecture, and technical consulting based in Jaipur.',
+    title: { absolute: 'Contact & Hire Kartik Sharma | Full Stack & Flutter Developer' },
+    description: 'Contact Kartik Sharma for full-time engineering roles, freelance web development, Flutter & Kotlin mobile apps, ERP systems, and AI integrations in Jaipur, India or remote.',
     keywords: [
         'Contact Kartik Sharma',
         'Hire Kartik Sharma',
-        'Hire Full Stack Developer',
+        'Hire Full Stack Developer Jaipur',
         'Hire MERN Stack Developer India',
         'Hire Flutter Developer Jaipur',
         'Freelance Web Developer India',
         'Full Stack Software Engineer Jaipur',
         'Kartik Sharma Email',
-        'Kartik Sharma Phone',
         'Next.js Developer for Hire',
         'React Developer Jaipur',
         'FastAPI Python Developer Hire',
-        'Software Consultant Jaipur',
-        'Hire Remote Developer India'
+        'Custom ERP Developer Jaipur',
+        'Hire Remote Developer India',
     ],
     authors: [{ name: 'Kartik Sharma', url: 'https://thekartiksharma.in' }],
     creator: 'Kartik Sharma',
@@ -28,24 +27,24 @@ export const metadata: Metadata = {
     },
     openGraph: {
         type: 'website',
-        locale: 'en_US',
+        locale: 'en_IN',
         url: 'https://thekartiksharma.in/contact',
-        title: 'Contact & Hire Kartik Sharma | Full Stack & MERN Developer',
-        description: 'Available for full-time engineering positions, freelance software contracts, and technical advisory roles.',
+        title: 'Contact & Hire Kartik Sharma | Full Stack & Flutter Developer',
+        description: 'Available for full-time software engineering roles, freelance web/mobile projects, and AI consulting.',
         siteName: 'Kartik Sharma Portfolio',
         images: [
             {
                 url: '/profile.png',
                 width: 1200,
                 height: 630,
-                alt: 'Contact Kartik Sharma - Full Stack Developer',
+                alt: 'Contact Kartik Sharma — Full Stack Developer',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Contact & Hire Kartik Sharma',
-        description: 'Full Stack & MERN Developer based in Jaipur, India. Connect for project collaborations and engineering opportunities.',
+        description: 'Full Stack, MERN & Flutter Developer in Jaipur, India. Connect for freelance projects and engineering roles.',
         creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
@@ -64,23 +63,23 @@ export const metadata: Metadata = {
 
 const contactJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'ContactPage',
-    name: 'Contact Kartik Sharma',
-    url: 'https://thekartiksharma.in/contact',
-    description: 'Contact details and hiring inquiry form for Kartik Sharma, Full Stack Developer.',
-    mainEntity: {
-        '@type': 'Person',
-        name: 'Kartik Sharma',
-        email: 'kartikuma9261@gmail.com',
-        url: 'https://thekartiksharma.in',
-        jobTitle: 'Full Stack & MERN Stack Developer',
-        address: {
-            '@type': 'PostalAddress',
-            addressLocality: 'Jaipur',
-            addressRegion: 'Rajasthan',
-            addressCountry: 'India'
-        }
-    }
+    '@graph': [
+        {
+            '@type': 'ContactPage',
+            name: 'Contact Kartik Sharma',
+            url: 'https://thekartiksharma.in/contact',
+            inLanguage: 'en-IN',
+            description: 'Contact details and hiring inquiry page for Kartik Sharma, Full Stack Developer.',
+            mainEntity: { '@id': 'https://thekartiksharma.in/#person' },
+        },
+        {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://thekartiksharma.in' },
+                { '@type': 'ListItem', position: 2, name: 'Contact', item: 'https://thekartiksharma.in/contact' },
+            ],
+        },
+    ],
 };
 
 export default function ContactPage() {

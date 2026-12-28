@@ -1,25 +1,26 @@
 import type { Metadata } from 'next';
 import { ExperienceClientContent } from './ExperienceClientContent';
+import { portfolioData } from '@/data/portfolio';
 
 export const metadata: Metadata = {
-    title: 'Work Experience & Engineering Roles | Kartik Sharma | Full Stack Developer',
-    description: 'Explore Kartik Sharma\'s engineering track record across 4 paid industry roles, international clients, and full-stack production platforms with React & Flutter.',
+    title: { absolute: 'Work Experience & Engineering Roles | Kartik Sharma' },
+    description: 'Explore Kartik Sharma\'s engineering track record across 4 paid industry roles (Sploink US, PetsGo, Anukriti Prakashan) and Zenzaawara AI Travel internship.',
     keywords: [
         'Kartik Sharma Experience',
         'Kartik Sharma Career',
-        'Sploink Frontend Developer',
+        'Sploink Frontend Developer US',
         'PetsGo PRANAG AI Developer',
-        'Anukriti Prakashan Web Developer',
+        'PetsGo Flutter Application Developer',
+        'Anukriti Prakashan Lead Web Developer',
+        'Zenzaawara AI Travel Backend Intern',
         'Full Stack Developer Experience',
         'Software Engineer Work History',
         'Freelance Web Developer India',
         'Remote Frontend Engineer US',
         'Flutter Developer Work Experience',
         'MERN Stack Roles',
-        'React Next.js Engineer',
-        'REST API Backend Engineer',
+        'FastAPI Backend Engineer',
         'Jaipur Software Engineer Experience',
-        'Vivekananda Global University VGU Experience'
     ],
     authors: [{ name: 'Kartik Sharma', url: 'https://thekartiksharma.in' }],
     creator: 'Kartik Sharma',
@@ -29,24 +30,24 @@ export const metadata: Metadata = {
     },
     openGraph: {
         type: 'profile',
-        locale: 'en_US',
+        locale: 'en_IN',
         url: 'https://thekartiksharma.in/experience',
         title: 'Work Experience & Engineering Roles | Kartik Sharma',
-        description: 'Professional engineering track record: 4 paid roles, international freelance clients, and scalable platform deployments.',
+        description: 'Professional engineering track record: 4 paid roles, international US startup engagement, and scalable production deployments.',
         siteName: 'Kartik Sharma Portfolio',
         images: [
             {
                 url: '/profile.png',
                 width: 1200,
                 height: 630,
-                alt: 'Kartik Sharma - Work Experience & Career Journey',
+                alt: 'Kartik Sharma — Work Experience & Career Journey',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Work Experience & Engineering Roles | Kartik Sharma',
-        description: 'Frontend Developer at Sploink, PRANAG AI Developer at PetsGo, and Web Developer at Anukriti Prakashan.',
+        description: 'Frontend Developer at Sploink (US), Full Stack & Mobile Dev at PetsGo, Lead Web Dev at Anukriti Prakashan & Backend Intern at Zenzaawara.',
         creator: '@KartikS34404452',
         images: ['/profile.png'],
     },
@@ -65,31 +66,36 @@ export const metadata: Metadata = {
 
 const experienceJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'ProfilePage',
-    name: 'Kartik Sharma Work Experience',
-    url: 'https://thekartiksharma.in/experience',
-    mainEntity: {
-        '@type': 'Person',
-        name: 'Kartik Sharma',
-        jobTitle: 'Full Stack & MERN Stack Developer',
-        worksFor: [
-            {
-                '@type': 'Organization',
-                name: 'Sploink',
-                location: 'United States (Remote)',
+    '@graph': [
+        {
+            '@type': 'ProfilePage',
+            '@id': 'https://thekartiksharma.in/experience#profilepage',
+            name: 'Kartik Sharma Work Experience',
+            url: 'https://thekartiksharma.in/experience',
+            inLanguage: 'en-IN',
+            isPartOf: { '@id': 'https://thekartiksharma.in/#website' },
+            mainEntity: {
+                '@type': 'Person',
+                '@id': 'https://thekartiksharma.in/#person',
+                name: 'Kartik Sharma',
+                jobTitle: 'Full Stack & MERN Stack Developer',
+                hasOccupation: (portfolioData.experiences || []).map((exp) => ({
+                    '@type': 'Role',
+                    roleName: exp.position,
+                    startDate: exp.startDate,
+                    ...(exp.endDate ? { endDate: exp.endDate } : {}),
+                    description: exp.description,
+                })),
             },
-            {
-                '@type': 'Organization',
-                name: 'PetsGo',
-                location: 'Jaipur, India',
-            },
-            {
-                '@type': 'Organization',
-                name: 'Anukriti Prakashan',
-                location: 'Jaipur, India',
-            }
-        ]
-    }
+        },
+        {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://thekartiksharma.in' },
+                { '@type': 'ListItem', position: 2, name: 'Experience', item: 'https://thekartiksharma.in/experience' },
+            ],
+        },
+    ],
 };
 
 export default function ExperiencePage() {
